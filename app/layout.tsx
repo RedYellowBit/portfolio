@@ -1,17 +1,13 @@
-import { IM_Fell_English } from "next/font/google";
 import type { Metadata } from "next";
-import "./globals.css";
+import { Playfair_Display } from "next/font/google";
+import "./gazette.css";
 
-import "./night.css";
-const book = IM_Fell_English({subsets:["latin"],weight:"400",style:["normal","italic"],variable:"--book"});
-
-export const metadata: Metadata = {
-  icons: { icon: "/icon.svg" },
-  title: "Bhagya Yelleti / RedYellowBit",
-  description: "Selected AI, backend and web projects by Bhagya Yelleti.",
+const press = Playfair_Display({subsets:["latin"],weight:["800","900"],style:["normal","italic"],variable:"--press"});
+export const metadata:Metadata={
+  title:"The RedYellowBit Gazette | Bhagya Yelleti",
+  description:"Bhagya Yelleti's selected work in AI, backend systems and the web.",
+  icons:{icon:"/ink.svg"}
 };
-
-export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="en" className={book.variable} suppressHydrationWarning>
-    <body><script dangerouslySetInnerHTML={{__html:"try{if(localStorage.getItem('ryb-theme')==='light')document.documentElement.dataset.theme='light'}catch{}"}}/>{children}</body></html>;
+export default function Layout({children}:{children:React.ReactNode}){
+  return <html lang="en" className={press.variable}><body>{children}</body></html>;
 }
