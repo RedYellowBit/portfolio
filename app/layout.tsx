@@ -14,7 +14,7 @@ const outfit = Outfit({
 
 export const metadata: Metadata = {
   title: "Bhagya Yelleti | Portfolio",
-  description: "Builder of intelligent digital experiences.",
+  description: "AI tools, backend services and web projects by Bhagya Yelleti.",
 };
 
 export default function RootLayout({
